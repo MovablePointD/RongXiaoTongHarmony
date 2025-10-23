@@ -1,0 +1,1 @@
+export const baseUrl:string="http://169.254.239.77:9090";
